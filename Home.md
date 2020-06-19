@@ -4,6 +4,7 @@ These pages are mostly meant for developers - whether you are part of the core B
 They summarise the workflow used in `hoki` and future release plans. 
 
 ### [Workflow and Release Cycle](https://github.com/HeloiseS/hoki/wiki/Workflow-and-release-cycle)
+### [Current Work and Upcoming Releases](https://github.com/HeloiseS/hoki/wiki/Current-work-and-Upcoming-Releases)
 
 ***
 
