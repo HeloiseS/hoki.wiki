@@ -16,9 +16,11 @@ The `hoki` team is making a conscious effort to do away with historically proble
 The development branches are **created from `release`** and centralise the addition or modification of features for future releases. 
 Multiple `dev` branches can be created for different releases with naming convention `devX.Y` where X and Y are integers and X.Y corresponds to the future release version.
 Having multiple `dev` branches allows features to be developed and put together on a single branch at a slower pace without messing up the next release.
+**You should not be committing code to the `dev` branches directly. You should create pull requests from feature branches (see below)**
 
 
-`dev` branches should be created by the Code Owner
+`dev` branches should be created by the Code Owner.
+
 
 ## The feature branches
 New features or significant code modifications should be done on their own branch. **One feature == one branch.** (And be careful you are working on the right branch!). 
