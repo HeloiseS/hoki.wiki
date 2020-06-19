@@ -27,6 +27,7 @@ New features or significant code modifications should be done on their own branc
 Feature branches should be created **from the relevant `dev` branch** and merged **back to the same `dev` branch**. 
 
 All `hoki` developers can create a feature branch as necessary and create pull-requests to the `dev` branch.
+**Ideally, a feature branch would only be merged once unittests have been created**
 
 ## Hot Fix branches
 If a bug is reported from a currently released version of the code and needs urgent fixing, hot fix branches should be created **from the `release` branch**. 
