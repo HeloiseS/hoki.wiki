@@ -24,7 +24,7 @@ Having multiple `dev` branches allows features to be developed and put together 
 
 ## The feature branches
 New features or significant code modifications should be done on their own branch. **One feature == one branch.** (And be careful you are working on the right branch!). 
-Feature branches should be created **from the relevant `dev`` branch** and merged **back to the same `dev` branch**. 
+Feature branches should be created **from the relevant `dev` branch** and merged **back to the same `dev` branch**. 
 
 All `hoki` developers can create a feature branch as necessary and create pull-requests to the `dev` branch.
 
