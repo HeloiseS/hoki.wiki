@@ -14,7 +14,8 @@ Upcoming patches including bug fixes and algorithm tweaks will be included in `v
 ## Complex Data Searches and Complex Stellar Populations - v1.6 - Major release
 
 ### New Features
-- `data_compilers` module: `ModelDataCompiler` added through [[PR35]](https://github.com/HeloiseS/hoki/pull/35)
+- `data_compilers` module: 
+    * `ModelDataCompiler` added through [[PR35]](https://github.com/HeloiseS/hoki/pull/35)
 - `csp` subpackage. 
 
 ***
