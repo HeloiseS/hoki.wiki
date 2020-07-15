@@ -1,4 +1,15 @@
-If you would like to contribute code to `hoki` we'd more than happy! You can fork one of our `dev` repositories (the one with the highest version number) and start adding the features you would like to contribute.
+## If you're fixing a bug
+
+Thanks for helping improve the `hoki` experience! If you are fixing a small bug you found, please fork the repository and create a hot_patch_[mybug] branch from the current `release` branch. 
+
+Then fix the bug and add a test in the relevant test submodule so that the testing suite checks it doesn't occur again in the future. 
+
+Finally, create your Pull Request! Make sure to cite the relevant Issue number and provide a link as well.  
+
+
+## If you're adding a larger code-base
+
+Thanks for helping develop `hoki`! You can fork one of our `dev` repositories (the one with the highest version number) and start adding the features you would like to contribute.
 
 Here are a few of the requirements we will check for when we review any pull request
 
